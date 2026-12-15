@@ -20,6 +20,8 @@ const csp = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
+  // Keep `next dev` from writing AGENTS.md and CLAUDE.md into the repo.
+  agentRules: false,
   poweredByHeader: false,
   productionBrowserSourceMaps: false,
   async headers() {
